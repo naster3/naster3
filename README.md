@@ -1,3 +1,5 @@
+**Español** · [English](https://github.com/naster3/naster3/blob/main/README.en.md)
+
 # Hola, soy Manuel Deño (Naster)
 
 **Desarrollador Full Stack · React, TypeScript, Python/FastAPI y SQL**
